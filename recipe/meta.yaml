@@ -1,6 +1,6 @@
 {% set name = "nncf" %}
-{% set version = "3.4.0" %}
-{% set python_min = "3.10" %}
+{% set version = "3.5.0" %}
+{% set python_min = "3.11" %}
 
 
 package:
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 40b835e275b091197b853344de98ebe1026b58acfb83ffe69b9a0be305371d66
+  sha256: 7bb56b21f8722f9a57789645441af17ee4df77b4d521b8ba87efe2e5fb0fa953
 
 build:
   number: 0
